@@ -1,6 +1,6 @@
 # Ex研修用
 >[wikiの書き方参照用リンク](https://www.google.com/url?q=https://gist.github.com/mignonstyle/083c9e1651d7734f84c99b8cf49d57fa&sa=D&ust=1582618923220000&usg=AFQjCNGaHEMF0ssW8-ETDC9qVVkiDl_kdw)
 ## 説明
-LitalicoワンダーのExpertコースの研修で使用しています。
-このリポジトリにはUnityの作品をアップしていきます。
-その他、学んだ内容をWikiにまとめます。
+LitalicoワンダーのExpertコースの研修で使用しています。  
+このリポジトリにはUnityの作品をアップしていきます。  
+その他、学んだ内容をWikiにまとめます。  
